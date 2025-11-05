@@ -1,4 +1,4 @@
-# 🏪 Store Rating System
+#  Store Rating System
 
 A full-stack web application that allows users to rate and review stores.  
 Built with **React (frontend)**, **Node.js + Express (backend)**, and **PostgreSQL** as the database.  
@@ -7,20 +7,23 @@ The app includes authentication, role-based access, and an intuitive admin dashb
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 🔐 **User Authentication (Login / Register)**
-- 🧩 **Role-based Access Control** — Admin, Store Owner, and User
-- 🏬 **Store Management** — Create, Read, Update, Delete
-- ⭐ **Rating & Review System** with average and recent ratings
-- 📊 **Admin Dashboard** for store analytics
-- 💻 **Modern, Responsive, and Scroll-friendly UI (React + Tailwind/MUI)**
-- ⚡ **JWT Token-based Authentication**
-- 🌐 **RESTful API Integration** (Axios + Express)
+-  **User Authentication (Login / Register)**
+-  **Role-based Access Control** — Admin, Store Owner, and User
+-  **Store Management** — Create, Read, Update, Delete
+-  **Rating & Review System** with average and recent ratings
+-  **Admin Dashboard** for store analytics
+-  **Modern, Responsive, and Scroll-friendly UI (React + Tailwind/MUI)**
+-  **JWT Token-based Authentication**
+-  **RESTful API Integration** (Axios + Express)
+-  **Pagination Support** — Efficiently loads store and rating data page by page for better performance
+-  **Skeleton Loading UI** — Displays animated placeholders while data is being fetched, enhancing user experience
+
 
 ---
 
-## 🧱 Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React.js  
@@ -40,7 +43,7 @@ The app includes authentication, role-based access, and an intuitive admin dashb
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 store-rating-system/
@@ -67,9 +70,9 @@ store-rating-system/
 
 ---
 
-## ⚙️ Setup & Installation
+##  Setup & Installation
 
-### 1️⃣ Backend Setup
+###  Backend Setup
 
 ```bash
 cd backend
@@ -113,7 +116,7 @@ Server runs at: **http://localhost:8080**
 
 ---
 
-### 2️⃣ Frontend Setup
+### Frontend Setup
 
 ```bash
 cd frontend
@@ -124,7 +127,7 @@ Frontend runs at: **http://localhost:3000**
 
 ---
 
-## 🔑 Authentication Flow
+##  Authentication Flow
 
 1. User logs in → backend sends **JWT token**
 2. Token is saved in `localStorage`
@@ -133,7 +136,7 @@ Frontend runs at: **http://localhost:3000**
 
 ---
 
-## 🧭 API Endpoints
+##  API Endpoints
 
 ### Auth
 | Method | Endpoint | Description |
@@ -160,7 +163,7 @@ Frontend runs at: **http://localhost:3000**
 
 ---
 
-## 🧮 Role-Based Access
+##  Role-Based Access
 
 | Role | Capabilities |
 |------|---------------|
@@ -170,7 +173,7 @@ Frontend runs at: **http://localhost:3000**
 
 ---
 
-## 🌟 Sample Users (Seed Data)
+##  Sample Users (Seed Data)
 
 | Role | Email | Password |
 |------|--------|-----------|
@@ -180,7 +183,7 @@ Frontend runs at: **http://localhost:3000**
 
 ---
 
-## 🧰 Available Scripts
+##  Available Scripts
 
 ### Backend
 | Command | Description |
@@ -199,7 +202,7 @@ Frontend runs at: **http://localhost:3000**
 
 ---
 
-## 🧑‍💻 Contributing
+##  Contributing
 
 1. Fork the repo  
 2. Create your feature branch  
@@ -214,10 +217,10 @@ Frontend runs at: **http://localhost:3000**
    ```bash
    git push origin feature/amazing-feature
    ```
-5. Open a Pull Request 🚀
+5. Open a Pull Request 
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the **MIT License**.
